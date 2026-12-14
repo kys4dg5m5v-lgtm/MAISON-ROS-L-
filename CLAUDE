@@ -1,0 +1,56 @@
+Claude brief — MAISON ROSÈL website
+
+Build a polished, responsive fashion brand website prototype for **MAISON ROSÈL**, a streetwear label with gothic and dark romance influences.
+
+## Goal
+
+Create a visually distinctive storefront prototype that feels like an independent fashion editorial while remaining easy to browse. The first version should demonstrate the brand identity and shopping flow. Do not claim that checkout, inventory, shipping, or payments are live.
+
+## Art direction
+
+- Mood: nocturnal, romantic, rebellious, cinematic, fashion-led; avoid horror imagery and overused gothic clichés.
+- Colors: charcoal black, bone white, muted burgundy, and cool gray.
+- Typography: expressive high-contrast serif for campaign headings; clean sans serif for navigation, product details, and controls.
+- Images: use elegant, appropriately licensed remote placeholder images or local placeholders. Aim for dramatic shadows, direct-flash portraits, night streets, old interiors, and close details of fabric. Keep image treatment cohesive.
+- Layout: generous editorial spacing, restrained borders, strong image composition, clear hierarchy, and subtle hover transitions. Avoid making the site hard to read.
+
+## Pages and components
+
+1. **Home**
+   - Announcement strip for a sample collection launch.
+   - Header with wordmark “MAISON ROSÈL”, links to Shop, About, and Contact, plus cart indicator and a mobile menu.
+   - Full-width hero campaign image with the headline “Облечи нощта.”, supporting line “Streetwear за тези, които намират красота в тъмното.”, and CTA “Разгледай колекцията”.
+   - New arrivals/product cards with image, product name, price, and quick view or product link.
+   - Editorial campaign section with a short brand mood paragraph.
+   - Category tiles, short About teaser, newsletter form, and footer with useful links and social placeholders.
+2. **Shop**
+   - Responsive product grid, category/size/price filters, sorting, and empty-state behavior.
+3. **Product detail**
+   - Image gallery, name, price, descriptive copy, size selector, size guide link, quantity control, add-to-cart button, and delivery/returns accordion.
+4. **About**
+   - Editorial brand story layout using placeholder copy that is clearly easy to replace.
+5. **Cart**
+   - Show chosen items and quantity controls; clearly label checkout as a non-functional prototype if no backend exists.
+
+## Behavior
+
+- Navigation and product cards work between pages or sections.
+- Filters, sorting, size selection, quantity, cart indicator, and newsletter form have sensible front-end interactions.
+- Persist the demo cart in local storage if practical.
+- Make keyboard focus visible, use semantic HTML, add descriptive alt text, and keep contrast readable.
+- Responsive layouts should work on mobile, tablet, and desktop.
+
+## Content and data
+
+- Use a small set of fictional sample products with neutral names and clearly replaceable data. Do not imply that products, prices, stock, shipping details, or contact information are real.
+- Do not invent a founder biography, sustainability claims, manufacturing locations, or customer reviews.
+- Keep all brand copy and product data easy to edit in one place.
+- Use the supplied exact spelling and accent: **MAISON ROSÈL**.
+
+## Implementation
+
+- First inspect the repository and existing instructions. Preserve its current stack and conventions where possible.
+- If the repository is empty, choose a simple, maintainable front-end setup and explain how to run it.
+- Build the site rather than only describing a mockup. Keep components and sample data organized.
+- Include a README with setup and run instructions, plus a short note explaining which content is placeholder.
+- When finished, summarize files changed and any setup steps. Do not connect real payments or collect real customer data.
